@@ -148,4 +148,3 @@ a real server on an ephemeral port).
 This is a local, single-user tool. The web server binds to `127.0.0.1` by
 default and has no authentication — do not expose it to a network.
 
-See `HANDOFF.md` for sandbox-specific notes.
